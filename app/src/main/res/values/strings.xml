@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AutoGestaoPro</string>
+    <string name="title_activity_splash_screen">SplashScreen</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_home_instrutor_screen">HomeInstrutorScreen</string>
+    <string name="title_activity_app_nav_host">AppNavHost</string>
+    <string name="title_activity_estudo">EstudoActivity</string>
+</resources>
